@@ -1,0 +1,38 @@
+[
+ {
+  "title": "In this town your shadow has to get a job 👤",
+  "file": "covers/shadow.jpg",
+  "due": "2026-12-15T16:45:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town the sea closes at six o'clock 🌊",
+  "file": "covers/sea.jpg",
+  "due": "2026-12-15T19:55:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town you can sell a year of your life for one million coins ⏳",
+  "file": "covers/years.jpg",
+  "due": "2026-12-16T17:30:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town the dogs own the people 🐶",
+  "file": "covers/dogs.jpg",
+  "due": "2026-12-16T20:05:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town Monday is a man and nobody likes him 📅",
+  "file": "covers/monday.jpg",
+  "due": "2026-12-17T15:40:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town the houses get hungry 🏠",
+  "file": "covers/hungry.jpg",
+  "due": "2026-12-17T20:10:00Z",
+  "done": null
+ }
+]

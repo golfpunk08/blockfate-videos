@@ -1,0 +1,18 @@
+name: thumbs
+on:
+  schedule: [{ cron: '23 * * * *' }]   # GitHub really starts it about twice a day; thumbs.py then waits for videos due soon
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: thumbs
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - run: python thumbs.py
+        env: { YT_CLIENT_ID: '${{ secrets.YT_CLIENT_ID }}', YT_CLIENT_SECRET: '${{ secrets.YT_CLIENT_SECRET }}', YT_REFRESH: '${{ secrets.YT_REFRESH }}' }
+      - if: always()
+        run: |
+          git config user.name autopost; git config user.email autopost@users.noreply.github.com
+          git add thumbs.json; git diff --cached --quiet || (git commit -m "covers set" && git pull --rebase && git push)
