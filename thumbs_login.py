@@ -10,7 +10,7 @@ class H(http.server.BaseHTTPRequestHandler):
     def log_message(self, *a): pass
 
 s = http.server.HTTPServer(('127.0.0.1', 0), H); uri = f'http://127.0.0.1:{s.server_port}'
-webbrowser.open('https://accounts.google.com/o/oauth2/v2/auth?' + urllib.parse.urlencode({'client_id': c['client_id'], 'redirect_uri': uri, 'response_type': 'code', 'access_type': 'offline', 'prompt': 'consent', 'state': state,
+webbrowser.open('https://accounts.google.com/o/oauth2/v2/auth?' + urllib.parse.urlencode({'client_id': c['client_id'], 'redirect_uri': uri, 'response_type': 'code', 'access_type': 'offline', 'prompt': 'select_account consent', 'state': state,
     'code_challenge': base64.urlsafe_b64encode(hashlib.sha256(ver.encode()).digest()).rstrip(b'=').decode(), 'code_challenge_method': 'S256', 'scope': 'https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.upload'}))
 print('Sign in in the browser and choose the Blockfate channel ...')
 while not got: s.handle_request()

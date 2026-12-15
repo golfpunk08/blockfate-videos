@@ -6,7 +6,7 @@ from datetime import datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__)); Q = os.path.join(HERE, 'thumbs.json'); API = 'https://www.googleapis.com/youtube/v3/'
 ID, SECRET, REFRESH = (os.environ.get(k) for k in ('YT_CLIENT_ID', 'YT_CLIENT_SECRET', 'YT_REFRESH'))
-WAIT = timedelta(hours=5.5)   # a GitHub job may run 6 h, and GitHub starts the schedule only about twice a day
+WAIT = timedelta(hours=float(os.environ.get('WAIT') or 5.5))   # a GitHub job may run 6 h, and GitHub starts the schedule only about twice a day
 key = lambda s: s.split(' #')[0].strip().lower()
 when = lambda e: datetime.fromisoformat(e['due'].replace('Z', '+00:00'))
 
