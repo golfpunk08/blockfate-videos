@@ -40,5 +40,29 @@
   "file": "covers/hungry.jpg",
   "due": "2026-12-17T20:10:00Z",
   "done": null
+ },
+ {
+  "title": "In this town the moon comes down for dinner 🌙",
+  "file": "covers/moon.jpg",
+  "due": "2026-12-18T15:30:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town the fish go fishing for people 🎣",
+  "file": "covers/fishing.jpg",
+  "due": "2026-12-18T20:00:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town every mom has a remote control 📺",
+  "file": "covers/remote.jpg",
+  "due": "2026-12-19T15:40:00Z",
+  "done": null
+ },
+ {
+  "title": "In this town you can pay somebody to sleep for you 😴",
+  "file": "covers/sleeper.jpg",
+  "due": "2026-12-19T20:10:00Z",
+  "done": null
  }
 ]
