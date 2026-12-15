@@ -10,6 +10,7 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # a run that waited in line must see what the run before it has done
       - run: python thumbs.py
         env: { WAIT: '${{ inputs.wait }}', YT_CLIENT_ID: '${{ secrets.YT_CLIENT_ID }}', YT_CLIENT_SECRET: '${{ secrets.YT_CLIENT_SECRET }}', YT_REFRESH: '${{ secrets.YT_REFRESH }}' }
       - if: always()
