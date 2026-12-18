@@ -283,12 +283,16 @@
   "due": "2026-12-22T18:45:00+01:00",
   "text": "In this town everyone has a star rating over their head ⭐ #inthistown #roblox #stars #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/rating-1/itt_rating.mp4",
-  "file": "covers/rating.jpg"
+  "file": "covers/rating.jpg",
+  "id": "kvYTdDxKw0c",
+  "cover": true
  },
  {
   "due": "2026-12-22T21:00:00+01:00",
   "text": "In this town every laugh gives your house a balloon 🎈 #inthistown #roblox #balloon #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/balloon-1/itt_balloon.mp4",
-  "file": "covers/balloon.jpg"
+  "file": "covers/balloon.jpg",
+  "id": "wpzo82GTLsE",
+  "cover": true
  }
 ]
