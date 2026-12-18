@@ -13,4 +13,4 @@ jobs:
       # committing the queue keeps the repo active, so GitHub never pauses the schedule
       - run: |
           git config user.name autopost; git config user.email autopost@users.noreply.github.com
-          git add queue.json; git diff --cached --quiet || (git commit -m "queue update" && git push)
+          git add queue.json; git diff --cached --quiet || (git commit -m "queue update" && for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1)
