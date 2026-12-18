@@ -307,12 +307,16 @@
   "due": "2026-12-23T13:00:00+01:00",
   "text": "In this town the lighthouse never goes out 🗼 #inthistown #roblox #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/lighthouse-1/itt_lighthouse.mp4",
-  "file": "covers/lighthouse.jpg"
+  "file": "covers/lighthouse.jpg",
+  "id": "2ngZmZTQoCQ",
+  "cover": true
  },
  {
   "due": "2026-12-23T16:30:00+01:00",
   "text": "In this town something walks around your house at night ⛄ #inthistown #roblox #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/nosey-1/itt_nosey.mp4",
-  "file": "covers/nosey.jpg"
+  "file": "covers/nosey.jpg",
+  "id": "ng6JdeSCW_A",
+  "cover": true
  }
 ]
