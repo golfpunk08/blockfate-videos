@@ -339,18 +339,24 @@
   "due": "2026-12-24T10:00:00+01:00",
   "text": "In this town you must never wave back 👋 #inthistown #roblox #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/wave-1/itt_wave.mp4",
-  "file": "covers/wave.jpg"
+  "file": "covers/wave.jpg",
+  "id": "_fkW44-EG8c",
+  "cover": true
  },
  {
   "due": "2026-12-24T13:00:00+01:00",
   "text": "In this town everyone can see how many friends you have 💔 #inthistown #roblox #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/friends-1/itt_friends.mp4",
-  "file": "covers/friends.jpg"
+  "file": "covers/friends.jpg",
+  "id": "bN2gCBb2SCE",
+  "cover": true
  },
  {
   "due": "2026-12-24T16:30:00+01:00",
   "text": "In this town the scarecrow takes one step every night 🌽 #inthistown #roblox #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/crow-1/itt_crow.mp4",
-  "file": "covers/crow.jpg"
+  "file": "covers/crow.jpg",
+  "id": "t637Uv7EJ0Q",
+  "cover": true
  }
 ]
