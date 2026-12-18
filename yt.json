@@ -318,5 +318,17 @@
   "file": "covers/nosey.jpg",
   "id": "ng6JdeSCW_A",
   "cover": true
+ },
+ {
+  "due": "2026-12-23T18:45:00+01:00",
+  "text": "In this town eating the last bite is deadly 🍪 #inthistown #roblox #fyp",
+  "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/lastbite-1/itt_lastbite.mp4",
+  "file": "covers/lastbite.jpg"
+ },
+ {
+  "due": "2026-12-23T21:00:00+01:00",
+  "text": "In this town the dead come back for one day as an animal 🪿 #inthistown #roblox #fyp",
+  "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/oneday-1/itt_oneday.mp4",
+  "file": "covers/oneday.jpg"
  }
 ]
