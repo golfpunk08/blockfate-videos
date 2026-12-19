@@ -395,24 +395,32 @@
   "due": "2026-12-23T22:30:00+01:00",
   "text": "In this town, you must never open the door on Christmas Eve 🎁 #inthistown #roblox #christmas #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/knock-1/itt_knock.mp4",
-  "file": "covers/knock.jpg"
+  "file": "covers/knock.jpg",
+  "id": "MGUUxWLErUU",
+  "cover": true
  },
  {
   "due": "2026-12-25T16:30:00+01:00",
   "text": "In this town, the first letter of your name decides your job 🔤 #inthistown #roblox #names #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/letter-1/itt_letter.mp4",
-  "file": "covers/letter.jpg"
+  "file": "covers/letter.jpg",
+  "id": "9lqNPgP9Xfw",
+  "cover": true
  },
  {
   "due": "2026-12-25T18:45:00+01:00",
   "text": "In this town, somebody has to read the volcano a bedtime story 🌋 #inthistown #roblox #story #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/volc-1/itt_volc.mp4",
-  "file": "covers/volc.jpg"
+  "file": "covers/volc.jpg",
+  "id": "jmY9Rba_4hA",
+  "cover": true
  },
  {
   "due": "2026-12-25T21:00:00+01:00",
   "text": "In this town, you hiccup when somebody thinks of you 👑 #inthistown #roblox #story #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/hic-1/itt_hic.mp4",
-  "file": "covers/hic.jpg"
+  "file": "covers/hic.jpg",
+  "id": "IdOesSY_LxE",
+  "cover": true
  }
 ]
