@@ -438,5 +438,23 @@
   "file": "covers/lid.jpg",
   "id": "nb7Wo9V6KiE",
   "cover": true
+ },
+ {
+  "due": "2026-12-26T16:30:00+01:00",
+  "text": "In this town, one hour on the island is one year on the shore 🌅 #inthistown #roblox #love #story",
+  "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/isle-1/itt_isle.mp4",
+  "file": "covers/isle.jpg"
+ },
+ {
+  "due": "2026-12-26T18:45:00+01:00",
+  "text": "In this town, one side of the river is always winter ❄️ #inthistown #roblox #love #story",
+  "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/spring-1/itt_spring.mp4",
+  "file": "covers/spring.jpg"
+ },
+ {
+  "due": "2026-12-26T21:00:00+01:00",
+  "text": "In this town, your star moves when you fall in love ⭐ #inthistown #roblox #love #story",
+  "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/lovestar-1/itt_lovestar.mp4",
+  "file": "covers/lovestar.jpg"
  }
 ]
