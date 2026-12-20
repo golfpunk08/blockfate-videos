@@ -427,12 +427,16 @@
   "due": "2026-12-26T10:00:00+01:00",
   "text": "In this town, somebody has to turn the world 🌍 #inthistown #roblox #story #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/crank-1/itt_crank.mp4",
-  "file": "covers/crank.jpg"
+  "file": "covers/crank.jpg",
+  "id": "A74PQOcgzoM",
+  "cover": true
  },
  {
   "due": "2026-12-26T13:00:00+01:00",
   "text": "In this town, somebody has to sit on the lid 🕳️ #inthistown #roblox #story #fyp",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/lid-1/itt_lid.mp4",
-  "file": "covers/lid.jpg"
+  "file": "covers/lid.jpg",
+  "id": "nb7Wo9V6KiE",
+  "cover": true
  }
 ]
