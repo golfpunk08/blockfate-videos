@@ -595,12 +595,16 @@
   "due": "2026-12-30T13:00:00+01:00",
   "text": "In this town you lose a piece every time you lie 🤥 #inthistown #roblox #christmas",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/lielose-1/itt_lielose.mp4",
-  "file": "covers/lielose.jpg"
+  "file": "covers/lielose.jpg",
+  "id": "ExotnIAY1E0",
+  "cover": true
  },
  {
   "due": "2026-12-30T16:30:00+01:00",
   "text": "In this town everyone gets a monster on December 31st 👹 #inthistown #roblox #newyear",
   "url": "https://github.com/golfpunk08/blockfate-videos/releases/download/nofeed-1/itt_nofeed.mp4",
-  "file": "covers/nofeed.jpg"
+  "file": "covers/nofeed.jpg",
+  "id": "Faa7O5bg2Gs",
+  "cover": true
  }
 ]
