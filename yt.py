@@ -20,6 +20,12 @@ def upload(e, h):
     r = urllib.request.Request(place, video, {**h, 'Content-Type': 'video/mp4'}, method='PUT')
     return json.load(urllib.request.urlopen(r, timeout=900))['id']
 
+def retire(i, e, h):   # "old" in an entry = replaced upload: private, no publish time, other title; never deleted
+    b = {'id': i, 'snippet': {'title': 'OLD ' + e['text'][:90], 'categoryId': '20'}, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}
+    r = urllib.request.Request(API + 'videos?part=snippet,status', json.dumps(b).encode(), {**h, 'Content-Type': 'application/json'}, method='PUT')
+    s = json.load(urllib.request.urlopen(r, timeout=120))['status']; assert s['privacyStatus'] == 'private' and not s.get('publishAt'), s
+    print('retired', i, flush=True)
+
 def main():
     queue = json.load(open(Q, encoding='utf-8')); save = lambda: json.dump(queue, open(Q, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
     todo = sorted((e for e in queue if not (e.get('id') and e.get('cover'))), key=when)
@@ -31,6 +37,9 @@ def main():
     for e in todo:
         try:
             if not e.get('id'):
+                if e.get('old'):
+                    retire(e['old'], e, h)
+                    if have.get(key(e['text'])) == e['old']: del have[key(e['text'])]
                 e['id'] = have.get(key(e['text'])) or upload(e, h); save()   # already on the channel: never twice
                 print('uploaded', e['due'], e['id'], e['text'][:50], flush=True)
             call(UP + f"thumbnails/set?videoId={e['id']}&uploadType=media", open(os.path.join(HERE, e['file']), 'rb').read(), {**h, 'Content-Type': 'image/jpeg'})
