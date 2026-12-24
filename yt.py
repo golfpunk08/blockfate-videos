@@ -20,11 +20,8 @@ def upload(e, h):
     r = urllib.request.Request(place, video, {**h, 'Content-Type': 'video/mp4'}, method='PUT')
     return json.load(urllib.request.urlopen(r, timeout=900))['id']
 
-def retire(i, e, h):   # "old" in an entry = replaced upload: private, no publish time, other title; never deleted
-    b = {'id': i, 'snippet': {'title': 'OLD ' + e['text'][:90], 'categoryId': '20'}, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}
-    r = urllib.request.Request(API + 'videos?part=snippet,status', json.dumps(b).encode(), {**h, 'Content-Type': 'application/json'}, method='PUT')
-    s = json.load(urllib.request.urlopen(r, timeout=120))['status']; assert s['privacyStatus'] == 'private' and not s.get('publishAt'), s
-    print('retired', i, flush=True)
+def booked(items):   # a replaced upload still goes out, or already did: the key may only read, so Elliott removes it in Studio
+    return any(v['status']['privacyStatus'] != 'private' or v['status'].get('publishAt') for v in items)
 
 def main():
     queue = json.load(open(Q, encoding='utf-8')); save = lambda: json.dump(queue, open(Q, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
@@ -38,7 +35,7 @@ def main():
         try:
             if not e.get('id'):
                 if e.get('old'):
-                    retire(e['old'], e, h)
+                    if booked(call(API + f"videos?part=status&id={e['old']}", headers=h)['items']): print('WAITING, old upload still there:', e['old'], flush=True); continue
                     if have.get(key(e['text'])) == e['old']: del have[key(e['text'])]
                 e['id'] = have.get(key(e['text'])) or upload(e, h); save()   # already on the channel: never twice
                 print('uploaded', e['due'], e['id'], e['text'][:50], flush=True)
@@ -60,6 +57,7 @@ def test():
     q = json.load(open(Q, encoding='utf-8'))
     assert len({key(x['text']) for x in q}) == len(q) and len({x['due'] for x in q}) == len(q)
     for x in q: assert len(x['text']) <= 100 and when(x).tzinfo and os.path.getsize(os.path.join(HERE, x['file'])) < 2e6
+    assert not booked([]) and not booked([{'status': {'privacyStatus': 'private'}}]) and booked([{'status': {'privacyStatus': 'public'}}]) and booked([{'status': {'privacyStatus': 'private', 'publishAt': 'x'}}])
     print('ok', len(q))
 
 if __name__ == '__main__': test() if sys.argv[1:] == ['test'] else main()
